@@ -1,0 +1,74 @@
+Advanced Data Analytics Lessons
+
+🔹 Lesson 1: Data Transformation with SQL (CASE & Functions)
+=========================================================
+Summary:
+Transform data inside SQL queries using CASE statements and built-in functions.
+CASE → conditional logic in SQL
+String functions → UPPER(), LOWER(), CONCAT()
+Date functions → MONTH(), YEAR(), DATEDIFF()
+
+Example:
+Classify customers:
+--------------------
+SELECT customer_name,
+       CASE
+         WHEN total_spent > 5000 THEN 'Premium'
+         ELSE 'Regular'
+       END as customer_type
+FROM sales;
+
+
+🔹 Lesson 2: Correlation Analysis
+===================================
+Summary:
+Correlation shows relationships between variables.
+Pearson correlation → linear relationships
+Spearman correlation → rank-based relationships
+Helps identify which features matter most
+
+Example:
+Sales vs. Marketing Spend → correlation = 0.87 (strong positive).
+Action → increase marketing budget to boost sales.
+
+
+🔹 Lesson 3: Hypothesis Testing (t-test, Chi-square)
+===================================================
+Summary:
+Hypothesis testing checks if observed patterns are real or random.
+t-test → compare two group means
+Chi-square test → check relationships in categorical data
+
+Example:
+“Do customers who use coupons spend more than those who don’t?” → Use a t-test.
+
+
+🔹 Lesson 4: Dashboard Design Principles
+=========================================
+Summary:
+Dashboards = decision tools. Keep them clear, simple, and business-focused.
+Use KPIs at the top (e.g., Revenue, Active Users)
+Use correct chart types (trend → line chart, comparison → bar chart)
+Avoid clutter
+
+Example:
+An HR dashboard shows:
+KPI: Total Employees = 1,200
+Chart: Attrition trend over 12 months
+Table: Top reasons for attrition
+
+
+🔹 Lesson 5: Case Study – Marketing Campaign Analysis
+===================================================
+Summary:
+Steps:
+------
+Use SQL to segment customers (Premium vs Regular)
+Analyze correlation between ad spend & conversions
+Perform hypothesis test → Did campaign increase conversions?
+Build a dashboard showing ROI per channel
+
+Example:
+E-commerce campaign → Found Email Marketing ROI = 250%, while Instagram ROI = 80%.
+
+
